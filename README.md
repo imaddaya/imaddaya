@@ -2,7 +2,7 @@
 
 <h3 align="center">Software Developer | Backend • Full-Stack</h3>
 
-I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows and automated testing. My university work also includes **image classification with Python and PyTorch**.
+I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My university work also includes **image classification with Python and PyTorch**.
 
 ## Technologies
 
@@ -11,12 +11,24 @@ I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Bo
 | Languages | Python, Java, TypeScript, JavaScript, SQL |
 | Frontend | React, Next.js, Angular, HTML, CSS, Zustand |
 | Backend | FastAPI, Spring Boot, Spring Security, REST APIs |
-| Data | PostgreSQL, SQLAlchemy, JPA/Hibernate, Flyway |
-| Testing | JUnit, MockMvc, Testcontainers, Playwright |
+| Data | PostgreSQL, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
+| Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
+| Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright |
 | Tools | Git, GitHub Actions, Docker, Maven, Linux/Ubuntu, WSL |
 | University research | PyTorch, deep learning, computer vision |
 
 ## Featured Projects
+
+### Support Ticket Pipeline
+
+A full-stack support-ticket application using **Python, FastAPI, PostgreSQL, Celery, Redis, React and TypeScript**, with **local Ollama AI integration**.
+
+- CSV ingestion with row-level validation, duplicate prevention, import reports and paginated ticket search.
+- Separate background workers for ingestion and AI processing, with persisted job progress and explicit retries.
+- Structured AI category and summary suggestions, original-ticket preservation and editable human reviews.
+- A responsive guided dashboard, Docker Compose setup, automated backend/frontend/browser tests and GitHub Actions verification.
+
+[Repository and setup](https://github.com/imaddaya/support-ticket-pipeline) · [Architecture](https://github.com/imaddaya/support-ticket-pipeline/blob/main/docs/ARCHITECTURE.md) · [Verified demo and test evidence](https://github.com/imaddaya/support-ticket-pipeline/blob/main/docs/ACCEPTANCE.md)
 
 ### Stock Portfolio Tracker
 
