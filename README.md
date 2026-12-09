@@ -1,101 +1,68 @@
 <h1 align="center">Hi 👋, I'm Imad Daya</h1>
 
-<h3 align="center">Software Developer | Full-Stack • Backend • AI/ML</h3>
+<h3 align="center">Software Developer | Backend • Full-Stack</h3>
 
-I'm a software developer focused on building **full-stack applications, backend systems, REST APIs, and AI/ML solutions**.
+I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows and automated testing. My university work also includes **image classification with Python and PyTorch**.
 
-My main experience is with **Python, TypeScript, JavaScript, React, Next.js, FastAPI, SQL, and PyTorch**. I enjoy working across the stack — from database design and backend APIs to frontend interfaces and machine learning systems.
+## Technologies
 
-I'm currently expanding my backend development skills with **Java, Spring Boot, and Hibernate**.
+| Area | Technologies used in my projects |
+| --- | --- |
+| Languages | Python, Java, TypeScript, JavaScript, SQL |
+| Frontend | React, Next.js, Angular, HTML, CSS, Zustand |
+| Backend | FastAPI, Spring Boot, Spring Security, REST APIs |
+| Data | PostgreSQL, SQLAlchemy, JPA/Hibernate, Flyway |
+| Testing | JUnit, MockMvc, Testcontainers, Playwright |
+| Tools | Git, GitHub Actions, Docker, Maven, Linux/Ubuntu, WSL |
+| University research | PyTorch, deep learning, computer vision |
 
----
+## Featured Projects
 
-### 🛠️ Technologies
+### Stock Portfolio Tracker
 
-**Languages**
-Python • TypeScript • JavaScript • Java *(learning)* • SQL • C • C++
+A full-stack stock portfolio application using **Python, FastAPI, SQLAlchemy, PostgreSQL, React, Next.js and TypeScript**.
 
-**Frontend**
-React • Next.js • Angular • HTML • CSS
+- Authentication, stock search, saved portfolio symbols, Alpha Vantage market data and historical charts.
+- JWT validation, encrypted API-key storage, database-backed market caching and timezone-aware email summaries.
+- Share quantities and purchase prices are stored locally in the browser.
 
-**Backend**
-FastAPI • REST APIs • Node.js • Spring Boot *(learning)*
+[Backend and setup](https://github.com/imaddaya/stock-tracker-backend) · [Frontend and setup](https://github.com/imaddaya/stock-tracker-frontend) · [API tests](https://github.com/imaddaya/stock-tracker-backend/tree/main/backend/tests) · [Playwright test scope](https://github.com/imaddaya/stock-tracker-frontend/blob/main/docs/TESTING.md)
 
-**Databases & ORM**
-PostgreSQL • MySQL • SQLAlchemy • Hibernate *(learning)*
+### LedgerFlow
 
-**AI / Machine Learning**
-PyTorch • Deep Learning • Computer Vision • Medical Image Classification
+An **educational fintech simulation** using **Java, Spring Boot, Spring Security, JPA/Hibernate and Angular**.
 
-**Tools & Platforms**
-Git • GitHub • Docker • Linux / Ubuntu • WSL • Bash • Postman • Vite • npm
+- Transfer approvals, refunds and CSV statement reconciliation.
+- Role-based access, idempotency keys, transaction locking and balanced double-entry journal records.
+- Published CI verification covers 13 backend tests, one PostgreSQL Testcontainers test, three frontend tests and an Angular production build.
 
----
+The application uses sample accounts and simulated transactions.
 
-## 🚀 Featured Projects
+[Repository and local demo](https://github.com/imaddaya/ledgerflow) · [Architecture](https://github.com/imaddaya/ledgerflow/blob/main/docs/ARCHITECTURE.md) · [Verification record](https://github.com/imaddaya/ledgerflow/blob/main/docs/TESTING.md)
 
-### 📈 Stock Portfolio Tracker
+### Renal Tumor Subtype Classification
 
-A full-stack stock portfolio management application built with **React, Next.js, TypeScript, Python, FastAPI, SQLAlchemy, and REST APIs**.
+A university project comparing histopathology image-classification models using **Python and PyTorch**, including **ResNet18, attention-based MIL, Vision Mamba and KAN variants**.
 
-Features include authentication, stock search, portfolio management, market-data integration, historical performance tracking, gains/losses analytics, interactive charts, email verification, password reset, and scheduled portfolio summaries.
+- Training and evaluation workflows with confusion matrices, precision, recall and F1-score.
+- FastAPI inference services and a React interface for image upload and model comparison.
+- Documented checkpoint, preprocessing and runtime requirements for the educational research experiment.
 
-**Backend:**
-https://github.com/imaddaya/stock-tracker-backend
+[Repository and setup](https://github.com/imaddaya/renal-tumor-subtype-classification)
 
-**Frontend:**
-https://github.com/imaddaya/stock-tracker-frontend
+### Movie Watchlist
 
----
+A **React** application for discovering movies and TV shows through the **TMDB API**, using **React Router, Zustand, Axios and Vite**.
 
-### 💳 LedgerFlow
+- Add and remove titles in a persistent browser-local watchlist.
+- Loading states, API error handling and missing-token feedback.
+- Automated tests for watchlist state, persistence and mocked API behavior.
 
-An educational fintech simulation built with **Java, Spring Boot, Angular, TypeScript, and JPA/Hibernate**.
+[Repository and setup](https://github.com/imaddaya/Movie-Watchlist)
 
-It demonstrates payment approvals, a double-entry ledger, refunds, and CSV statement reconciliation using simulated transactions for local demonstration.
+## Interests
 
-**Repository:**
-https://github.com/imaddaya/ledgerflow
-
----
-
-### 🧠 Renal Tumor Subtype Classification
-
-A deep-learning system for classifying renal tumor subtypes from histopathology images using **Python and PyTorch**.
-
-The project explores multiple architectures including **ResNet18, Attention-Based MIL, Vision Mamba, and KAN-based variants**, with evaluation using confusion matrices, precision, recall, F1-score, and class-specific error analysis.
-
-It also includes **FastAPI backend integration and a React interface** for model selection, image inference, and multi-model comparison.
-
-**Repository:**
-https://github.com/imaddaya/renal-tumor-subtype-classification
-
----
-
-### 🎬 Movie Watchlist
-
-A React application for discovering movies and TV shows using the **TMDB API**, with watchlist management and persistent client-side state.
-
-Built with **React, React Router, Zustand, Axios, and Vite**.
-
-**Repository:**
-https://github.com/imaddaya/Movie-Watchlist
-
----
-
-### 🌱 Currently Learning
-
-I'm currently strengthening my backend development skills with:
-
-**Java • Spring Boot • Hibernate**
-
-I'm particularly interested in applying my existing experience with REST APIs, databases, authentication, and backend architecture to the Java ecosystem.
-
----
-
-### 💡 Interests
-
-Software Engineering • Backend Development • Full-Stack Development • AI / Machine Learning • Computer Vision
+Software engineering · Backend development · Full-stack development · Machine learning · Computer vision
 
 ---
 
