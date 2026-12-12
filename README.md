@@ -2,7 +2,7 @@
 
 <h3 align="center">Software Developer | Backend, Full-Stack & QA Automation</h3>
 
-I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My QA portfolio also includes **Postman API testing, SQL verification, Playwright browser automation, k6 performance experiments and Jira defect tracking**. My university work includes **image classification with Python and PyTorch**.
+I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My QA portfolio also includes **Postman API testing, SQL verification, Playwright browser automation, k6 performance experiments and written defect reports**. My university work includes **image classification with Python and PyTorch**.
 
 ## Technologies
 
@@ -14,7 +14,7 @@ I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Bo
 | Data | PostgreSQL, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
 | Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
-| Tools | Git, GitHub Actions, Docker Compose, nginx, Jira, Maven, Linux/Ubuntu, WSL |
+| Tools | Git, GitHub Actions, Docker Compose, nginx, Jira (project practice), Maven, Linux/Ubuntu, WSL |
 | University research | PyTorch, deep learning, computer vision |
 
 ## Featured Projects
@@ -25,10 +25,10 @@ A booking application and QA portfolio using **React, TypeScript, FastAPI and Po
 
 - Booking, atomic rescheduling, availability rules, time zones and role-scoped records.
 - Executed PostgreSQL behavior tests, Postman API assertions, Playwright scenarios across Chromium/Firefox and phone emulation, SQL invariants and small k6 experiments.
-- Reproducible defect reports, regression tests and real Jira issue/status tracking.
+- Reproducible defect reports, fixes and regression tests.
 - Docker Compose setup, a step-by-step local walkthrough and published GitHub Actions results.
 
-[Expanded version and setup](https://github.com/imaddaya/appointment-booking-qa-lab/tree/codex/real-life-booking) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/codex/real-life-booking/docs/VERIFICATION.md) · [Jira workflow evidence](https://github.com/imaddaya/appointment-booking-qa-lab/blob/codex/real-life-booking/docs/JIRA.md)
+[Repository and setup](https://github.com/imaddaya/appointment-booking-qa-lab) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/VERIFICATION.md) · [Defect records](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/JIRA.md)
 
 ### Open Career
 
