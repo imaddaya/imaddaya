@@ -14,7 +14,7 @@ I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Bo
 | Data | PostgreSQL, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
 | Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
-| Tools | Git, GitHub Actions, Docker Compose, nginx, Jira (project practice), Maven, Linux/Ubuntu, WSL |
+| Tools | Git, GitHub Actions, Docker Compose, nginx, Jira , Maven, Linux/Ubuntu, WSL |
 | University research | PyTorch, deep learning, computer vision |
 
 ## Featured Projects
