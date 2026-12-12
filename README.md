@@ -9,12 +9,12 @@ I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Bo
 | Area | Technologies used in my projects |
 | --- | --- |
 | Languages | Python, Java, TypeScript, JavaScript, SQL |
-| Frontend | React, Next.js, Angular, HTML, CSS, Tailwind CSS, Zustand |
-| Backend | FastAPI, Django REST Framework, Spring Boot, Spring Security, REST APIs |
+| Frontend | React, Next.js, Angular, Vite, HTML, CSS, Tailwind CSS, Zustand |
+| Backend | FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
 | Data | PostgreSQL, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
 | Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
-| Tools | Git, GitHub Actions, Docker Compose, Jira, Maven, Linux/Ubuntu, WSL |
+| Tools | Git, GitHub Actions, Docker Compose, nginx, Jira, Maven, Linux/Ubuntu, WSL |
 | University research | PyTorch, deep learning, computer vision |
 
 ## Featured Projects
