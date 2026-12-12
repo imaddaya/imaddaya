@@ -1,23 +1,43 @@
 <h1 align="center">Hi 👋, I'm Imad Daya</h1>
 
-<h3 align="center">Software Developer | Backend • Full-Stack</h3>
+<h3 align="center">Software Developer | Backend, Full-Stack & QA Automation</h3>
 
-I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My university work also includes **image classification with Python and PyTorch**.
+I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My QA portfolio also includes **Postman API testing, SQL verification, Playwright browser automation, k6 performance experiments and Jira defect tracking**. My university work includes **image classification with Python and PyTorch**.
 
 ## Technologies
 
 | Area | Technologies used in my projects |
 | --- | --- |
 | Languages | Python, Java, TypeScript, JavaScript, SQL |
-| Frontend | React, Next.js, Angular, HTML, CSS, Zustand |
-| Backend | FastAPI, Spring Boot, Spring Security, REST APIs |
+| Frontend | React, Next.js, Angular, HTML, CSS, Tailwind CSS, Zustand |
+| Backend | FastAPI, Django REST Framework, Spring Boot, Spring Security, REST APIs |
 | Data | PostgreSQL, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
-| Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright |
-| Tools | Git, GitHub Actions, Docker, Maven, Linux/Ubuntu, WSL |
+| Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
+| Tools | Git, GitHub Actions, Docker Compose, Jira, Maven, Linux/Ubuntu, WSL |
 | University research | PyTorch, deep learning, computer vision |
 
 ## Featured Projects
+
+### SlotDesk — Appointment Booking QA Lab
+
+A booking application and QA portfolio using **React, TypeScript, FastAPI and PostgreSQL**, with customer, provider and staff workflows.
+
+- Booking, atomic rescheduling, availability rules, time zones and role-scoped records.
+- Executed PostgreSQL behavior tests, Postman API assertions, Playwright scenarios across Chromium/Firefox and phone emulation, SQL invariants and small k6 experiments.
+- Reproducible defect reports, regression tests and real Jira issue/status tracking.
+- Docker Compose setup, a step-by-step local walkthrough and published GitHub Actions results.
+
+[Expanded version and setup](https://github.com/imaddaya/appointment-booking-qa-lab/tree/codex/real-life-booking) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/codex/real-life-booking/docs/VERIFICATION.md) · [Jira workflow evidence](https://github.com/imaddaya/appointment-booking-qa-lab/blob/codex/real-life-booking/docs/JIRA.md)
+
+### Open Career
+
+An in-progress career platform using **Django REST Framework, PostgreSQL, Next.js, React and TypeScript**.
+
+- Verified accounts, password recovery, private profiles and owner/version-protected CV PDF management.
+- Session/CSRF checks and automated backend/frontend regression tests.
+
+[Repository and local setup](https://github.com/imaddaya/open-career)
 
 ### Support Ticket Pipeline
 
@@ -74,7 +94,7 @@ A **React** application for discovering movies and TV shows through the **TMDB A
 
 ## Interests
 
-Software engineering · Backend development · Full-stack development · Machine learning · Computer vision
+Software engineering · Backend development · Full-stack development · QA automation · Machine learning · Computer vision
 
 ---
 
