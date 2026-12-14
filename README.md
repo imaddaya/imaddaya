@@ -14,8 +14,24 @@ I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Bo
 | Data | PostgreSQL, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
 | Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
-| Tools | Git, GitHub Actions, Docker Compose, nginx, Jira , Maven, Linux/Ubuntu, WSL |
+| Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, Linux/Ubuntu, WSL |
 | University research | PyTorch, deep learning, computer vision |
+
+## Project walkthroughs
+
+Open a project guide for setup instructions and illustrated usage steps.
+
+| Project | Workflow | Guide |
+| --- | --- | --- |
+| SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
+| Support Ticket Pipeline | CSV import, background processing and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
+| Stock Tracker | Stock search, portfolio positions and price history | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
+| LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
+| Movie Watchlist | Discovery and browser-persisted watchlists | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
+| Renal Tumor Classification | Model selection and research reports | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
+| Open Career | Verified accounts, private profiles and CV management | [Setup and usage guide](https://github.com/imaddaya/open-career#try-it-step-by-step) |
+
+![SlotDesk screen tour](https://raw.githubusercontent.com/imaddaya/appointment-booking-qa-lab/main/docs/screenshots/walkthrough.gif)
 
 ## Featured Projects
 
@@ -28,7 +44,7 @@ A booking application and QA portfolio using **React, TypeScript, FastAPI and Po
 - Reproducible defect reports, fixes and regression tests.
 - Docker Compose setup, a step-by-step local walkthrough and published GitHub Actions results.
 
-[Repository and setup](https://github.com/imaddaya/appointment-booking-qa-lab) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/VERIFICATION.md) · [Defect records](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/JIRA.md)
+[Repository and setup](https://github.com/imaddaya/appointment-booking-qa-lab) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/VERIFICATION.md) · [Defect reports](https://github.com/imaddaya/appointment-booking-qa-lab/tree/main/qa/defects)
 
 ### Open Career
 
