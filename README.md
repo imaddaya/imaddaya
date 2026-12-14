@@ -29,7 +29,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
 | Movie Watchlist | Discovery and browser-persisted watchlists | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
 | Renal Tumor Classification | Model selection and research reports | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
-| Open Career | Verified accounts, private profiles and CV management | [Setup and usage guide](https://github.com/imaddaya/open-career#try-it-step-by-step) |
+| Open Career | Verified accounts, private profiles and CV management | [Screenshots and screen tour](https://github.com/imaddaya/open-career#try-it-step-by-step) |
 
 ![SlotDesk screen tour](https://raw.githubusercontent.com/imaddaya/appointment-booking-qa-lab/main/docs/screenshots/walkthrough.gif)
 
