@@ -31,7 +31,6 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Renal Tumor Classification | Model selection and research reports | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
 | Open Career | Verified accounts, private profiles and CV management | [Screenshots and screen tour](https://github.com/imaddaya/open-career#try-it-step-by-step) |
 
-![SlotDesk screen tour](https://raw.githubusercontent.com/imaddaya/appointment-booking-qa-lab/main/docs/screenshots/walkthrough.gif)
 
 ## Featured Projects
 
