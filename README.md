@@ -15,6 +15,7 @@ I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Bo
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
 | Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
 | Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, Linux/Ubuntu, WSL |
+| Automation & documents | Python CLI, ReportLab, unittest, argparse, JSON |
 | University research | PyTorch, deep learning, computer vision |
 
 ## Project walkthroughs
@@ -33,6 +34,15 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 
 ## Featured Projects
+
+### CareerHub
+
+A private Python workspace for application records, project-to-technology matching and PDF CV generation.
+
+- Combines demonstrated project evidence against required technologies and preserves application and CV history.
+- Imports spreadsheet/text records and renders company-named PDF CVs with ReportLab.
+- Generates native Google Sheets batch updates, with persistent JSON records in Google Drive managed through connected tools.
+- Automated unit tests and a reproducible command-line demonstration with illustrated usage steps.
 
 ### SlotDesk — Appointment Booking QA Lab
 
