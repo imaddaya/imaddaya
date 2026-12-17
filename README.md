@@ -2,18 +2,18 @@
 
 <h3 align="center">Software Developer | Backend, Full-Stack & QA Automation</h3>
 
-I build **web applications and REST APIs** with **Python/FastAPI, Java/Spring Boot, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My QA portfolio also includes **Postman API testing, SQL verification, Playwright browser automation, k6 performance experiments and written defect reports**. My university work includes **image classification with Python and PyTorch**.
+I build **web applications and REST APIs** with **C#/ASP.NET Core, Python/FastAPI, Java/Spring Boot, Angular, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My QA portfolio also includes **Postman API testing, SQL verification, Playwright browser automation, k6 performance experiments and written defect reports**. My university work includes **image classification with Python and PyTorch**.
 
 ## Technologies
 
 | Area | Technologies used in my projects |
 | --- | --- |
-| Languages | Python, Java, TypeScript, JavaScript, SQL |
+| Languages | Python, Java, C#, TypeScript, JavaScript, SQL |
 | Frontend | React, Next.js, Angular, Vite, HTML, CSS, Tailwind CSS, Zustand |
-| Backend | FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
-| Data | PostgreSQL, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
+| Backend | .NET 10, ASP.NET Core, FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
+| Data | PostgreSQL, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
-| Testing | pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
+| Testing | xUnit, pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
 | Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, Linux/Ubuntu, WSL |
 | Automation & documents | Python CLI, ReportLab, unittest, argparse, JSON |
 | University research | PyTorch, deep learning, computer vision |
@@ -24,6 +24,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 | Project | Workflow | Guide |
 | --- | --- | --- |
+| Research Request Desk | Brief intake, analyst assignment, review and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
 | Support Ticket Pipeline | CSV import, background processing and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
 | Stock Tracker | Stock search, portfolio positions and price history | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
@@ -34,6 +35,19 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 
 ## Featured Projects
+
+### Research Request Desk
+
+A local research-request workspace using **C#, .NET 10, ASP.NET Core, PostgreSQL/Npgsql and Angular**.
+
+- Captures briefs, assigns analysts, tracks deadlines and moves requests through review/completion/reopening.
+- Uses PostgreSQL transactions and version checks to preserve activity history and reject stale concurrent updates.
+- Verified with 16 real PostgreSQL integration tests, 16 frontend unit tests and 3 Chromium browser tests.
+- Published setup instructions, real screenshots and a short recording using synthetic data.
+
+This is a local portfolio demonstration without authentication; it does not provide investment advice or live market data.
+
+[Repository and setup](https://github.com/imaddaya/research-request-desk) · [Verification](https://github.com/imaddaya/research-request-desk/blob/main/docs/VERIFICATION.md)
 
 ### CareerHub
 
