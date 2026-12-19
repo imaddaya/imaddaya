@@ -2,7 +2,7 @@
 
 <h3 align="center">Software Developer | Backend, Full-Stack & QA Automation</h3>
 
-I build **web applications and REST APIs** with **C#/ASP.NET Core, Python/FastAPI, Java/Spring Boot, Angular, React/Next.js and TypeScript**. My projects cover relational data models, authentication, transaction workflows, background processing, AI-assisted ticket review and automated testing. My QA portfolio also includes **Postman API testing, SQL verification, Playwright browser automation, k6 performance experiments and written defect reports**. My university work includes **image classification with Python and PyTorch**.
+I build **web applications and REST APIs** with **TypeScript/Node.js/Express, C#/ASP.NET Core, Python/FastAPI, Java/Spring Boot, Angular and React/Next.js**. My projects cover relational data models, authentication, transaction workflows, background processing, bilingual English/Arabic interfaces, AI-assisted ticket review and automated testing. My QA portfolio also includes **Postman API testing, SQL verification, Playwright browser automation, k6 performance experiments and written defect reports**. My university work includes **image classification with Python and PyTorch**.
 
 ## Technologies
 
@@ -10,10 +10,10 @@ I build **web applications and REST APIs** with **C#/ASP.NET Core, Python/FastAP
 | --- | --- |
 | Languages | Python, Java, C#, TypeScript, JavaScript, SQL |
 | Frontend | React, Next.js, Angular, Vite, HTML, CSS, Tailwind CSS, Zustand |
-| Backend | .NET 10, ASP.NET Core, FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
-| Data | PostgreSQL, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
+| Backend | Node.js, Express, .NET 10, ASP.NET Core, FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
+| Data | PostgreSQL, node-postgres, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
-| Testing | xUnit, pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
+| Testing | Node.js test runner, xUnit, pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
 | Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, Linux/Ubuntu, WSL |
 | Automation & documents | Python CLI, ReportLab, unittest, argparse, JSON |
 | University research | PyTorch, deep learning, computer vision |
@@ -24,6 +24,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 | Project | Workflow | Guide |
 | --- | --- | --- |
+| Client Follow-up Desk | Lead intake, assignments, next steps, notes and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
 | Research Request Desk | Brief intake, analyst assignment, review and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
 | Support Ticket Pipeline | CSV import, background processing and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
@@ -35,6 +36,19 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 
 ## Featured Projects
+
+### Client Follow-up Desk
+
+A bilingual **TypeScript/Node.js/Express, React and PostgreSQL** workspace for client conversations and follow-up dates.
+
+- Captures leads, assigns owners, filters due work and records stage changes and notes.
+- Provides English/Arabic labels and a responsive right-to-left interface.
+- Uses PostgreSQL transactions and version checks; stale edits preserve the browser draft until explicit reload.
+- Verified with 17 real PostgreSQL integration tests, 3 frontend unit tests and 4 Chromium browser tests; includes actual screenshots and a workflow recording.
+
+Single-workspace local demo with synthetic contacts, without authentication or live messaging integrations.
+
+[Repository and setup](https://github.com/imaddaya/client-followup-desk) · [Verification](https://github.com/imaddaya/client-followup-desk/blob/main/docs/VERIFICATION.md)
 
 ### Research Request Desk
 
