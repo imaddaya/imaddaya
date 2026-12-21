@@ -12,7 +12,7 @@ I build **web applications and REST APIs** with **TypeScript/Node.js/Express, C#
 | Frontend | React, Next.js, Angular, Vite, HTML, CSS, Tailwind CSS, Zustand |
 | Backend | Node.js, Express, .NET 10, ASP.NET Core, FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
 | Data | PostgreSQL, node-postgres, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
-| Queues & AI integration | Celery, Redis, HTTPX, Ollama, structured LLM outputs |
+| Queues & AI integration | Celery, Redis, HTTPX, Ollama, OpenAI Responses API integration, bounded tool calling, n8n, structured LLM outputs |
 | Testing | Node.js test runner, xUnit, pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
 | Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, Linux/Ubuntu, WSL |
 | Automation & documents | Python CLI, ReportLab, unittest, argparse, JSON |
@@ -24,6 +24,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 | Project | Workflow | Guide |
 | --- | --- | --- |
+| Service Brief Desk | Intake → catalog tool call → editable brief → human approval; n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
 | Client Follow-up Desk | Lead intake, assignments, next steps, notes and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
 | Research Request Desk | Brief intake, analyst assignment, review and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
@@ -36,6 +37,12 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 
 ## Featured Projects
+
+### Service Brief Desk
+
+A Python/FastAPI, SQLite and JavaScript intake workspace with a bounded catalog-reading agent, schema-validated briefs and version-protected human approval. Includes an executed n8n HTTP workflow,12 API/agent tests and4 Chromium checks. OpenAI Responses integration is verified with controlled transports; the default demo replays deterministic responses, with no paid inference.
+
+[Repository and setup](https://github.com/imaddaya/service-brief-desk) · [Verification](https://github.com/imaddaya/service-brief-desk/blob/main/docs/VERIFICATION.md)
 
 ### Client Follow-up Desk
 
