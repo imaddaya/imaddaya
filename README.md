@@ -16,6 +16,7 @@ I build **web applications and REST APIs** with **TypeScript/Node.js/Express, C#
 | Testing | Node.js test runner, xUnit, pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
 | Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, Linux/Ubuntu, WSL |
 | Automation & documents | Python CLI, ReportLab, unittest, argparse, JSON |
+| Data analysis & ML | pandas, NumPy, scikit-learn, Matplotlib, PyTorch |
 | University research | PyTorch, deep learning, computer vision |
 
 ## Project walkthroughs
