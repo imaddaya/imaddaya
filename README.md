@@ -14,7 +14,7 @@ I build **web applications and REST APIs** with **TypeScript/Node.js/Express, C#
 | Data | PostgreSQL, node-postgres, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, OpenAI Responses API integration, bounded tool calling, n8n, structured LLM outputs |
 | Testing | Node.js test runner, xUnit, pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
-| Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, Linux/Ubuntu, WSL |
+| Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, XML (Maven configuration), Linux/Ubuntu, WSL |
 | Automation & documents | Python CLI, ReportLab, unittest, argparse, JSON |
 | Data analysis & ML | pandas, NumPy, scikit-learn, Matplotlib, PyTorch |
 | University research | PyTorch, deep learning, computer vision |
