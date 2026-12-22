@@ -9,7 +9,7 @@ I build **web applications and REST APIs** with **TypeScript/Node.js/Express, C#
 | Area | Technologies used in my projects |
 | --- | --- |
 | Languages | Python, Java, C#, TypeScript, JavaScript, SQL |
-| Frontend | React, Next.js, Angular, Vite, HTML, CSS, Tailwind CSS, Zustand |
+| Frontend | React, Next.js, Angular, vanilla ES5 JavaScript, jQuery, HTML5 video, Vite, HTML, CSS, Tailwind CSS, Zustand |
 | Backend | Node.js, Express, .NET 10, ASP.NET Core, FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
 | Data | PostgreSQL, node-postgres, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, OpenAI Responses API integration, bounded tool calling, n8n, structured LLM outputs |
@@ -25,6 +25,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 | Project | Workflow | Guide |
 | --- | --- | --- |
+| Living Room Library | Keyboard navigation, catalog filters, saved list and video resume | [Screenshots and workflow recording](https://github.com/imaddaya/living-room-library#use-the-library) |
 | Service Brief Desk | Intake → catalog tool call → editable brief → human approval; n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
 | Client Follow-up Desk | Lead intake, assignments, next steps, notes and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
 | Research Request Desk | Brief intake, analyst assignment, review and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
@@ -38,6 +39,18 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 
 ## Featured Projects
+
+### Living Room Library
+
+A browser video library using **vanilla ES5 JavaScript, jQuery, HTML/CSS and HTML5 video**, with a read-only local Node.js catalog server.
+
+- Direction-key navigation, catalog search/filters, a persistent saved list and playback resume.
+- Handles catalog outages, invalid responses, media failure and unavailable browser storage.
+- Verified with 8 model/ES5 parsing checks and 10 browser tests across Chromium and Firefox, with desktop/mobile screenshots and an actual interaction recording.
+
+Uses original, unprotected demo media. ES5 syntax is checked; native TV hardware/SDKs and commercial streaming/DRM are not verified.
+
+[Repository and setup](https://github.com/imaddaya/living-room-library) · [Verification](https://github.com/imaddaya/living-room-library/blob/main/docs/VERIFICATION.md)
 
 ### Service Brief Desk
 
