@@ -31,7 +31,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Research Request Desk | Briefs, versioned documents, report approvals and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
 | Support Ticket Pipeline | Ticket import, assignments, overdue queue and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
-| Stock Tracker | Stock search, portfolio positions and price history | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
+| Stock Tracker | Account positions, buy/sell history and price charts | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
 | LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
 | Movie Watchlist | Discovery, viewing stages, personal ratings and notes | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
 | Renal Tumor Classification | Batch research queue, retry/cancel controls and CSV history | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
@@ -133,7 +133,9 @@ A full-stack stock portfolio application using **Python, FastAPI, SQLAlchemy, Po
 
 - Authentication, stock search, saved portfolio symbols, Alpha Vantage market data and historical charts.
 - JWT validation, encrypted API-key storage, database-backed market caching and timezone-aware email summaries.
-- Share quantities and purchase prices are stored locally in the browser.
+- Immutable decimal buy/sell records and weighted average positions persist in PostgreSQL across browsers; request IDs and owner locks prevent duplicate trades and overselling.
+- Owner-bound adds/trades/removals and late-response session protection; verified with 30 PostgreSQL tests, eight controlled browser checks, a real account workflow and rebuilt-container persistence/mobile checks.
+- Python/Node runtimes and lockfiles align; actual environment/image/npm audits found zero known vulnerabilities. Fresh SMTP and market-provider calls were not exercised.
 
 [Backend and setup](https://github.com/imaddaya/stock-tracker-backend) · [Frontend and setup](https://github.com/imaddaya/stock-tracker-frontend) · [API tests](https://github.com/imaddaya/stock-tracker-backend/tree/main/backend/tests) · [Playwright test scope](https://github.com/imaddaya/stock-tracker-frontend/blob/main/docs/TESTING.md)
 
