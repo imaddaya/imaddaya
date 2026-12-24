@@ -26,7 +26,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Project | Workflow | Guide |
 | --- | --- | --- |
 | Living Room Library | Keyboard navigation, catalog filters, saved list and video resume | [Screenshots and workflow recording](https://github.com/imaddaya/living-room-library#use-the-library) |
-| Service Brief Desk | Intake → catalog tool call → editable brief → human approval; n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
+| Service Brief Desk | Intake, human review, approved PDF proposals and n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
 | Client Follow-up Desk | Lead intake, recurring calls/tasks, due reminders and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
 | Research Request Desk | Brief intake, analyst assignment, review and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
@@ -54,7 +54,7 @@ Uses original, unprotected demo media. ES5 syntax is checked; native TV hardware
 
 ### Service Brief Desk
 
-A Python/FastAPI, SQLite and JavaScript intake workspace with a bounded catalog-reading agent, schema-validated briefs and version-protected human approval. Includes an executed n8n HTTP workflow,12 API/agent tests and4 Chromium checks. OpenAI Responses integration is verified with controlled transports; the default demo replays deterministic responses, with no paid inference.
+A Python/FastAPI, SQLite and JavaScript intake workspace with a bounded catalog-reading agent, schema-validated briefs and version-protected human approval. Adds approved PDF proposals with ReportLab and safe asynchronous request switching. Verified with 17 API/PDF tests and six Chromium checks; includes a previously executed n8n HTTP workflow. OpenAI Responses integration uses controlled transports and deterministic demo responses, without paid inference. PDF fonts cover Western European text.
 
 [Repository and setup](https://github.com/imaddaya/service-brief-desk) · [Verification](https://github.com/imaddaya/service-brief-desk/blob/main/docs/VERIFICATION.md)
 
