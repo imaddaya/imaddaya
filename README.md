@@ -33,7 +33,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Support Ticket Pipeline | CSV import, background processing and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
 | Stock Tracker | Stock search, portfolio positions and price history | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
 | LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
-| Movie Watchlist | Discovery and browser-persisted watchlists | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
+| Movie Watchlist | Discovery, viewing stages, personal ratings and notes | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
 | Renal Tumor Classification | Model selection and research reports | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
 | Open Career | Verified accounts, private profiles and CV management | [Screenshots and screen tour](https://github.com/imaddaya/open-career#try-it-step-by-step) |
 
@@ -160,9 +160,9 @@ A university project comparing histopathology image-classification models using 
 
 A **React** application for discovering movies and TV shows through the **TMDB API**, using **React Router, Zustand, Axios and Vite**.
 
-- Add and remove titles in a persistent browser-local watchlist.
+- Save titles with viewing stages, personal ratings, notes and stage filters in a browser-local watchlist.
 - Loading states, API error handling and missing-token feedback.
-- Automated tests for watchlist state, persistence and mocked API behavior.
+- Legacy migration and damaged-entry recovery preserve valid saved titles. Verified with 11 Vitest tests and a Chromium production-preview workflow; dependency audit reported zero known vulnerabilities.
 
 [Repository and setup](https://github.com/imaddaya/Movie-Watchlist)
 
