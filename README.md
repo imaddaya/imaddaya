@@ -44,9 +44,9 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 A browser video library using **vanilla ES5 JavaScript, jQuery, HTML/CSS and HTML5 video**, with a read-only local Node.js catalog server.
 
-- Direction-key navigation, catalog search/filters, a persistent saved list and playback resume.
+- Direction-key navigation, catalog search/filters, separate viewer profiles, isolated saved lists and playback resume.
 - Handles catalog outages, invalid responses, media failure and unavailable browser storage.
-- Verified with 8 model/ES5 parsing checks and 10 browser tests across Chromium and Firefox, with desktop/mobile screenshots and an actual interaction recording.
+- Verified with 10 model/ES5 parsing checks and 12 browser tests across Chromium and Firefox, with desktop/mobile screenshots and an actual interaction recording.
 
 Uses original, unprotected demo media. ES5 syntax is checked; native TV hardware/SDKs and commercial streaming/DRM are not verified.
 
