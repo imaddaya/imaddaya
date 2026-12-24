@@ -27,7 +27,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | --- | --- | --- |
 | Living Room Library | Keyboard navigation, catalog filters, saved list and video resume | [Screenshots and workflow recording](https://github.com/imaddaya/living-room-library#use-the-library) |
 | Service Brief Desk | Intake → catalog tool call → editable brief → human approval; n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
-| Client Follow-up Desk | Lead intake, assignments, next steps, notes and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
+| Client Follow-up Desk | Lead intake, recurring calls/tasks, due reminders and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
 | Research Request Desk | Brief intake, analyst assignment, review and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
 | Support Ticket Pipeline | CSV import, background processing and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
@@ -62,10 +62,10 @@ A Python/FastAPI, SQLite and JavaScript intake workspace with a bounded catalog-
 
 A bilingual **TypeScript/Node.js/Express, React and PostgreSQL** workspace for client conversations and follow-up dates.
 
-- Captures leads, assigns owners, filters due work and records stage changes and notes.
+- Captures leads, assigns owners, and schedules recurring calls/tasks with due reminders and atomic next check-ins.
 - Provides English/Arabic labels and a responsive right-to-left interface.
 - Uses PostgreSQL transactions and version checks; stale edits preserve the browser draft until explicit reload.
-- Verified with 17 real PostgreSQL integration tests, 3 frontend unit tests and 4 Chromium browser tests; includes actual screenshots and a workflow recording.
+- Verified with 20 real PostgreSQL integration tests, 3 frontend unit tests and 7 Chromium browser tests; includes actual screenshots and a workflow recording.
 
 Single-workspace local demo with synthetic contacts, without authentication or live messaging integrations.
 
