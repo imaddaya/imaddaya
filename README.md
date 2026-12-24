@@ -34,7 +34,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Stock Tracker | Stock search, portfolio positions and price history | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
 | LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
 | Movie Watchlist | Discovery, viewing stages, personal ratings and notes | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
-| Renal Tumor Classification | Model selection and research reports | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
+| Renal Tumor Classification | Batch research queue, retry/cancel controls and CSV history | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
 | Open Career | Verified accounts, private profiles and CV management | [Screenshots and screen tour](https://github.com/imaddaya/open-career#try-it-step-by-step) |
 
 
@@ -152,7 +152,8 @@ A university project comparing histopathology image-classification models using 
 
 - Training and evaluation workflows with confusion matrices, precision, recall and F1-score.
 - FastAPI inference services and a React interface for image upload and model comparison.
-- Documented checkpoint, preprocessing and runtime requirements for the educational research experiment.
+- Sequential batch experiments with sample labels, retries, cancellation and CSV-exportable browser history.
+- Passed 15 CPU/API tests, six queue-model tests and three Chromium workflows using synthetic inputs; trained checkpoints/dataset and CUDA execution remain unavailable or unverified.
 
 [Repository and setup](https://github.com/imaddaya/renal-tumor-subtype-classification)
 
