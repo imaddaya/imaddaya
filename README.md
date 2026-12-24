@@ -30,7 +30,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Client Follow-up Desk | Lead intake, recurring calls/tasks, due reminders and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
 | Research Request Desk | Briefs, versioned documents, report approvals and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
-| Support Ticket Pipeline | CSV import, background processing and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
+| Support Ticket Pipeline | Ticket import, assignments, overdue queue and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
 | Stock Tracker | Stock search, portfolio positions and price history | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
 | LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
 | Movie Watchlist | Discovery, viewing stages, personal ratings and notes | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
@@ -122,9 +122,10 @@ A full-stack support-ticket application using **Python, FastAPI, PostgreSQL, Cel
 - CSV ingestion with row-level validation, duplicate prevention, import reports and paginated ticket search.
 - Separate background workers for ingestion and AI processing, with persisted job progress and explicit retries.
 - Structured AI category and summary suggestions, original-ticket preservation and editable human reviews.
-- A responsive guided dashboard, Docker Compose setup, automated backend/frontend/browser tests and GitHub Actions verification.
+- Assignees, ticket stages and a deadline-ordered overdue queue, with version checks and workflow drafts preserved across polling.
+- Passed 28 backend tests, 11 frontend tests and five production-build Chromium flows, plus a real Redis/Celery worker check. Python/npm audits reported zero known vulnerabilities; live-provider results remain historical.
 
-[Repository and setup](https://github.com/imaddaya/support-ticket-pipeline) · [Architecture](https://github.com/imaddaya/support-ticket-pipeline/blob/main/docs/ARCHITECTURE.md) · [Verified demo and test evidence](https://github.com/imaddaya/support-ticket-pipeline/blob/main/docs/ACCEPTANCE.md)
+[Repository and setup](https://github.com/imaddaya/support-ticket-pipeline) · [Architecture](https://github.com/imaddaya/support-ticket-pipeline/blob/main/docs/ARCHITECTURE.md) · [Verified demo and test evidence](https://github.com/imaddaya/support-ticket-pipeline/blob/main/docs/VERIFICATION-UPGRADES.md)
 
 ### Stock Portfolio Tracker
 
