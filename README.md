@@ -28,7 +28,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Living Room Library | Keyboard navigation, catalog filters, saved list and video resume | [Screenshots and workflow recording](https://github.com/imaddaya/living-room-library#use-the-library) |
 | Service Brief Desk | Intake, human review, approved PDF proposals and n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
 | Client Follow-up Desk | Lead intake, recurring calls/tasks, due reminders and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
-| Research Request Desk | Brief intake, analyst assignment, review and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
+| Research Request Desk | Briefs, versioned documents, report approvals and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
 | SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
 | Support Ticket Pipeline | CSV import, background processing and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
 | Stock Tracker | Stock search, portfolio positions and price history | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
@@ -77,7 +77,8 @@ A local research-request workspace using **C#, .NET 10, ASP.NET Core, PostgreSQL
 
 - Captures briefs, assigns analysts, tracks deadlines and moves requests through review/completion/reopening.
 - Uses PostgreSQL transactions and version checks to preserve activity history and reject stale concurrent updates.
-- Verified with 16 real PostgreSQL integration tests, 16 frontend unit tests and 3 Chromium browser tests.
+- Versioned PDF/TXT/DOCX documents, immutable prior bytes and latest-approved report downloads; independent editor drafts survive note/detail saves.
+- Verified with 19 real PostgreSQL integration tests, 16 frontend unit tests and five Chromium workflows. npm and NuGet audits reported zero known vulnerabilities.
 - Published setup instructions, real screenshots and a short recording using synthetic data.
 
 This is a local portfolio demonstration without authentication; it does not provide investment advice or live market data.
