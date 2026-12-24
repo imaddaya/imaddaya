@@ -35,7 +35,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
 | Movie Watchlist | Discovery, viewing stages, personal ratings and notes | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
 | Renal Tumor Classification | Batch research queue, retry/cancel controls and CSV history | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
-| Open Career | Verified accounts, private profiles and CV management | [Screenshots and screen tour](https://github.com/imaddaya/open-career#try-it-step-by-step) |
+| Open Career | Verified accounts, private CVs, job browsing and application tracking | [Screenshots and screen tour](https://github.com/imaddaya/open-career#try-it-step-by-step) |
 
 
 ## Featured Projects
@@ -110,7 +110,8 @@ A booking application and QA portfolio using **React, TypeScript, FastAPI and Po
 An in-progress career platform using **Django REST Framework, PostgreSQL, Next.js, React and TypeScript**.
 
 - Verified accounts, password recovery, private profiles and owner/version-protected CV PDF management.
-- Session/CSRF checks and automated backend/frontend regression tests.
+- Salary-transparent job filters and private saved-application stages/notes with independent draft preservation and stale-write rejection.
+- Passed 131 backend tests in each settings mode, 223 frontend tests and two actual Chromium workflows. Session/CSRF/owner checks remain enforced; no applications or real emails are sent by the demo workflow.
 
 [Repository and local setup](https://github.com/imaddaya/open-career)
 
