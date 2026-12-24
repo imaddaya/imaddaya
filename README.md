@@ -169,6 +169,16 @@ A **React** application for discovering movies and TV shows through the **TMDB A
 
 [Repository and setup](https://github.com/imaddaya/Movie-Watchlist)
 
+### BudgetWise — Personal Expense and Budget Tracker
+
+A **Python/FastAPI, PostgreSQL and Next.js/React** personal budgeting application with verified accounts, expense categories, monthly budgets and spending summaries.
+
+- Exact-decimal amounts, owner-bound HttpOnly sessions, idempotent expense retries and concurrent-write protection.
+- Independent budget drafts survive unrelated saves; conflicts require explicit discard before reloading.
+- Verified with 14 real PostgreSQL/API tests and five Chromium checks; frontend build and dependency audits passed.
+
+Source repositories are private. Uses a local development code outbox and USD; no bank integration or production deployment is claimed.
+
 ## Interests
 
 Software engineering · Backend development · Full-stack development · QA automation · Machine learning · Computer vision
