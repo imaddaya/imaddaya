@@ -32,7 +32,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | SlotDesk | Booking, FIFO waitlists and role-based scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
 | Support Ticket Pipeline | Ticket import, assignments, overdue queue and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
 | Stock Tracker | Account positions, buy/sell history and price charts | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
-| LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
+| LedgerFlow | Recurring payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
 | Movie Watchlist | Discovery, viewing stages, personal ratings and notes | [Screenshots and screen tour](https://github.com/imaddaya/Movie-Watchlist#try-it-step-by-step) |
 | Renal Tumor Classification | Batch research queue, retry/cancel controls and CSV history | [Visual research guide](https://github.com/imaddaya/renal-tumor-subtype-classification#use-the-interface) |
 | Open Career | Verified accounts, private CVs, job browsing and application tracking | [Screenshots and screen tour](https://github.com/imaddaya/open-career#try-it-step-by-step) |
@@ -141,15 +141,15 @@ A full-stack stock portfolio application using **Python, FastAPI, SQLAlchemy, Po
 
 ### LedgerFlow
 
-An **educational fintech simulation** using **Java, Spring Boot, Spring Security, JPA/Hibernate and Angular**.
+An **educational fintech simulation** using **Java, Spring Boot 4, Spring Security, JPA/Hibernate and Angular**.
 
-- Transfer approvals, refunds and CSV statement reconciliation.
-- Role-based access, idempotency keys, transaction locking and balanced double-entry journal records.
-- Published CI verification covers 13 backend tests, one PostgreSQL Testcontainers test, three frontend tests and an Angular production build.
+- Recurring simulated requests with pause/resume/cancel, separate approval for every occurrence, refunds and CSV reconciliation.
+- Role-based access, lost-response retry protection, transaction locking and balanced double-entry journals.
+- Verified 17 H2/MockMvc tests, four PostgreSQL checks, four frontend tests and actual recurring browser workflows. Upgrade/restart retained existing records; Maven runtime and npm scans found zero known advisories.
 
 The application uses sample accounts and simulated transactions.
 
-[Repository and local demo](https://github.com/imaddaya/ledgerflow) · [Architecture](https://github.com/imaddaya/ledgerflow/blob/main/docs/ARCHITECTURE.md) · [Verification record](https://github.com/imaddaya/ledgerflow/blob/main/docs/TESTING.md)
+[Repository and local demo](https://github.com/imaddaya/ledgerflow) · [Architecture](https://github.com/imaddaya/ledgerflow/blob/main/docs/ARCHITECTURE.md) · [Verification record](https://github.com/imaddaya/ledgerflow/blob/main/docs/VERIFICATION-UPGRADES.md)
 
 ### Renal Tumor Subtype Classification
 
