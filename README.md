@@ -182,6 +182,16 @@ A **Python/FastAPI, PostgreSQL and Next.js/React** personal budgeting applicatio
 
 Source repositories are private. Uses a local development code outbox and USD; no bank integration or production deployment is claimed.
 
+### Social Media API (private)
+
+A **Python/FastAPI and SQLAlchemy** backend for authenticated profiles, posts and comments, using PostgreSQL or SQLite.
+
+- Author-only changes, Argon2 password storage, expiring bearer tokens and password-change token invalidation.
+- Bounded feeds, private-field exclusion and rollback when records disappear during an edit.
+- Passed 22 SQLite and 22 PostgreSQL tests, actual container HTTP/Swagger checks and exact restart retention. Native and container dependency scans found zero known vulnerabilities.
+
+Source remains private. This is a local backend with Swagger, without a separate social-feed frontend or production deployment.
+
 ## Interests
 
 Software engineering · Backend development · Full-stack development · QA automation · Machine learning · Computer vision
