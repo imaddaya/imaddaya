@@ -29,7 +29,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 | Service Brief Desk | Intake, human review, approved PDF proposals and n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
 | Client Follow-up Desk | Lead intake, recurring calls/tasks, due reminders and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
 | Research Request Desk | Briefs, versioned documents, report approvals and activity | [Screenshots and workflow recording](https://github.com/imaddaya/research-request-desk#use-the-desk) |
-| SlotDesk | Booking, availability and staff scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
+| SlotDesk | Booking, FIFO waitlists and role-based scheduling | [Screenshots and screen tour](https://github.com/imaddaya/appointment-booking-qa-lab#try-it-step-by-step) |
 | Support Ticket Pipeline | Ticket import, assignments, overdue queue and human review | [Screenshots and screen tour](https://github.com/imaddaya/support-ticket-pipeline#try-it-step-by-step) |
 | Stock Tracker | Account positions, buy/sell history and price charts | [Screenshots and screen tour](https://github.com/imaddaya/stock-tracker-frontend#try-it-step-by-step) |
 | LedgerFlow | Payment requests, approvals and journal entries | [Screenshots and screen tour](https://github.com/imaddaya/ledgerflow#try-it-step-by-step) |
@@ -98,12 +98,12 @@ A private Python workspace for application records, project-to-technology matchi
 
 A booking application and QA portfolio using **React, TypeScript, FastAPI and PostgreSQL**, with customer, provider and staff workflows.
 
-- Booking, atomic rescheduling, availability rules, time zones and role-scoped records.
-- Executed PostgreSQL behavior tests, Postman API assertions, Playwright scenarios across Chromium/Firefox and phone emulation, SQL invariants and small k6 experiments.
+- Booking, atomic rescheduling, availability rules and FIFO cancellation offers with expiry and idempotent acceptance.
+- Passed 37 backend tests, 42 Chromium/Firefox/phone-emulation checks, 35 Postman assertions, SQL invariants and three k6 checks, plus a real desktop/mobile waitlist flow.
 - Reproducible defect reports, fixes and regression tests.
-- Docker Compose setup, a step-by-step local walkthrough and published GitHub Actions results.
+- Matched Docker/QA runtimes and schema checks. Application dependency audits are clean; optional Android QA tooling retains 13 advisories and real-device checks remain unverified.
 
-[Repository and setup](https://github.com/imaddaya/appointment-booking-qa-lab) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/VERIFICATION.md) · [Defect reports](https://github.com/imaddaya/appointment-booking-qa-lab/tree/main/qa/defects)
+[Repository and setup](https://github.com/imaddaya/appointment-booking-qa-lab) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/VERIFICATION-UPGRADES.md) · [Defect reports](https://github.com/imaddaya/appointment-booking-qa-lab/tree/main/qa/defects)
 
 ### Open Career
 
