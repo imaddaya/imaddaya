@@ -11,7 +11,7 @@ I build **web applications and REST APIs** with **TypeScript/Node.js/Express, C#
 | Languages | Python, Java, C#, TypeScript, JavaScript, SQL |
 | Frontend | React, Next.js, Angular, vanilla ES5 JavaScript, jQuery, HTML5 video, Vite, HTML, CSS, Tailwind CSS, Zustand |
 | Backend | Node.js, Express, .NET 10, ASP.NET Core, FastAPI, Django REST Framework, Spring Boot, Spring Security, Pydantic, REST APIs |
-| Data | PostgreSQL, node-postgres, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
+| Data | PostgreSQL, SQLite, SQL star schemas / dimensional modeling, CSV ETL, node-postgres, Npgsql, SQLAlchemy, Alembic, JPA/Hibernate, Flyway |
 | Queues & AI integration | Celery, Redis, HTTPX, Ollama, OpenAI Responses API integration, bounded tool calling, n8n, structured LLM outputs |
 | Testing | Node.js test runner, xUnit, pytest, Vitest, React Testing Library, JUnit, MockMvc, Testcontainers, Playwright, Postman CLI, k6 |
 | Tools | Git, GitHub Actions, Docker Compose, nginx, Maven, XML (Maven configuration), Linux/Ubuntu, WSL |
@@ -25,6 +25,7 @@ Open a project guide for setup instructions and illustrated usage steps.
 
 | Project | Workflow | Guide |
 | --- | --- | --- |
+| Care Claims Mart | Audited CSV loading, dimensional SQL reports and filtered export | [Screenshots, recording and data-model guide](https://github.com/imaddaya/care-claims-mart#use-the-workspace) |
 | Living Room Library | Keyboard navigation, catalog filters, saved list and video resume | [Screenshots and workflow recording](https://github.com/imaddaya/living-room-library#use-the-library) |
 | Service Brief Desk | Intake, human review, approved PDF proposals and n8n HTTP workflow | [Screenshots and workflow recording](https://github.com/imaddaya/service-brief-desk#use) |
 | Client Follow-up Desk | Lead intake, recurring calls/tasks, due reminders and Arabic RTL | [Screenshots and workflow recording](https://github.com/imaddaya/client-followup-desk#use-the-desk) |
@@ -104,6 +105,17 @@ A booking application and QA portfolio using **React, TypeScript, FastAPI and Po
 - Matched Docker/QA runtimes and schema checks. Application dependency audits are clean; optional Android QA tooling retains 13 advisories and real-device checks remain unverified.
 
 [Repository and setup](https://github.com/imaddaya/appointment-booking-qa-lab) · [Verification and scope](https://github.com/imaddaya/appointment-booking-qa-lab/blob/main/docs/VERIFICATION-UPGRADES.md) · [Defect reports](https://github.com/imaddaya/appointment-booking-qa-lab/tree/main/qa/defects)
+
+### Care Claims Mart
+
+A local synthetic-claims reporting mart using **Python, SQLite / SQL, JavaScript, HTML and CSS**.
+
+- One-claim fact grain with date, provider and category dimensions; SQL star-schema reporting.
+- Transactional CSV staging/ETL, exact integer-cent measures, duplicate-safe loads, rejected-row audit and source-batch lineage.
+- Filtered monthly/provider/category reports and CSV exports; existing claims survive conflicting re-imports.
+- Passed 20 backend/HTTP tests, an actual Chromium import/filter/export/recovery/mobile workflow and Firefox report checks. Synthetic learning data only; no production or clinical claims.
+
+[Repository and local setup](https://github.com/imaddaya/care-claims-mart) · [Data-model learning guide](https://github.com/imaddaya/care-claims-mart/blob/main/docs/DATA-MODEL.md) · [Verification and captures](https://github.com/imaddaya/care-claims-mart/blob/main/docs/VERIFICATION.md)
 
 ### Open Career
 
